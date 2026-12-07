@@ -1,0 +1,13 @@
+numpy>=1.26
+scipy>=1.11
+trimesh>=4.0
+networkx>=3.0          # trimesh repair / splitting
+rtree>=1.0             # trimesh spatial queries
+fast-simplification>=0.1.7   # quadric decimation of large meshes
+py7zr>=0.20            # fallback 7z extraction (prefer the 7z binary on servers)
+tqdm>=4.0
+matplotlib>=3.8
+# optional: torch (GPU moments, scripts/build_dataset.py --device cuda)
+libigl>=2.5            # exact point-to-mesh distances for evaluation metrics
+scikit-image>=0.22     # optional: cross-check of marching cubes in baseline tests
+pymeshlab>=2025.7        # feature-preserving isotropic remeshing of GT targets (method/targets.py)
